@@ -1,0 +1,368 @@
+radxa-firmware (0.2.43) noble; urgency=medium
+
+  [ Stephen Chen ]
+  * fix: radxa-firmware-qcs9075: add firmware-qcom-audioreach
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Mon, 19 Oct 2026 02:54:25 +0000
+
+radxa-firmware (0.2.42) noble; urgency=medium
+
+  [ Stephen Chen ]
+  * feat: add firmware link for Radxa DragonBay 4 Pro
+  * feat: add firmware link for Radxa DragonStation 6
+  * feat: radxa-firmware: add as22x1x firmware
+  * feat: update dragon-q8b adsp firmware
+
+  [ ZHANG Yuntian ]
+  * feat: import PowerVR firmware for A733
+
+  [ Jiali Chen ]
+  * feat: link dragon-q6a DSP firmware to dragon-q6b
+  * fix:  update qcs6490 dsp firmware
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 17 Sep 2026 08:36:43 +0000
+
+radxa-firmware (0.2.41) noble; urgency=medium
+
+  [ Stephen Chen ]
+  * feat: update dragon-q8b adsp firmware for battman sensor support
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Wed, 19 Aug 2026 10:26:23 +0000
+
+radxa-firmware (0.2.40) noble; urgency=medium
+
+  [ Stephen Chen ]
+  * feat: add firmware link for radxa vmarc-q9075 io board
+  * fix: update dragon-q8b adsp firmware
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Mon, 17 Aug 2026 08:24:43 +0000
+
+radxa-firmware (0.2.39) noble; urgency=medium
+
+  [ Xinming Chen ]
+  * fix: add symlink for cypress/cyfmac43430-sdio.txt
+
+  [ ZHANG Yuntian ]
+  * fix: workaround Type-C port reset on Q8B
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Fri, 31 Jul 2026 02:22:07 +0000
+
+radxa-firmware (0.2.38) noble; urgency=medium
+
+  [ RadxaSongjun ]
+  * firmware: sc8280xp: add qupv3_fw.elf
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 16 Jul 2026 02:53:58 +0000
+
+radxa-firmware (0.2.37) noble; urgency=medium
+
+  [ Stephen Chen ]
+  * fix: update dragon-q8b adsp firmware
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Mon, 29 Jun 2026 07:55:13 +0000
+
+radxa-firmware (0.2.36) noble; urgency=medium
+
+  [ Chongbiao Chen ]
+  * fix: use wildcard for firmware paths in sc8280xp initramfs hook
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Fri, 26 Jun 2026 11:23:45 +0000
+
+radxa-firmware (0.2.35) noble; urgency=medium
+
+  [ Chongbiao Chen ]
+  * fix: add zst fallback for sc8280xp initramfs hook
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Sat, 06 Jun 2026 05:25:37 +0000
+
+radxa-firmware (0.2.34) noble; urgency=medium
+
+  [ Chongbiao Chen ]
+  * fix: add firmware dependency alternatives for GPU and display fw
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Fri, 05 Jun 2026 12:08:46 +0000
+
+radxa-firmware (0.2.33) noble; urgency=medium
+
+  [ Chongbiao Chen ]
+  * feat: add A660 GPU and 21BX display fw to initramfs
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Fri, 05 Jun 2026 09:08:36 +0000
+
+radxa-firmware (0.2.32) noble; urgency=medium
+
+  [ Stephen Chen ]
+  * feat: add sc8280xp vpu firmware
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Fri, 05 Jun 2026 03:43:41 +0000
+
+radxa-firmware (0.2.31) noble; urgency=medium
+
+  [ Stephen Chen ]
+  * fix: Add linux-firmware-qualcomm-misc for resolute
+
+  [ Jiali Chen ]
+  * fix: refine the granularity of soft links
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 21 May 2026 11:57:39 +0000
+
+radxa-firmware (0.2.30) noble; urgency=medium
+
+  [ ZHANG Yuntian ]
+  * chore: update QCS6490 firmware arrangement
+  * feat: add initial radxa-firmware-sc8280xp
+  * fix: add cyfmac43430-sdio.txt symlink
+  * Update pkg.conf.template
+
+  [ Chongbiao Chen ]
+  * feat: add initramfs-hook
+  * chore: update firmware link for airbox q900
+
+  [ Jiali Chen ]
+  * feat: add radxa-cm-q64 firmware
+
+  [ Stephen Chen ]
+  * feat: radxa-firmware-sc8280xp: Add firmware and libraries
+  * feat: update dragon-q8b firmware
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 14 May 2026 08:42:36 +0000
+
+radxa-firmware (0.2.29) noble; urgency=medium
+
+  [ Stephen Chen ]
+  * feat: radxa-firmware-qcs6490: use firmware and libraries from qcm6490-wp
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Sat, 14 Feb 2026 03:23:20 +0000
+
+radxa-firmware (0.2.28) noble; urgency=medium
+
+  [ CodeChenL ]
+  * feat: add pkg.conf.template
+
+  [ Chongbiao Chen ]
+  * chore: move firmware to radxa-firmware
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Mon, 26 Jan 2026 02:11:15 +0000
+
+radxa-firmware (0.2.27) noble; urgency=medium
+
+  [ HE Zhengyu ]
+  * feat: add radxa-firmware-qcs9075
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Wed, 05 Nov 2025 10:47:26 +0000
+
+radxa-firmware (0.2.26) noble; urgency=medium
+
+  [ HE Zhengyu ]
+  * feat: add radxa-firmware-qcs6490
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 23 Oct 2025 13:25:12 +0000
+
+radxa-firmware (0.2.25) noble; urgency=medium
+
+  [ Jiali Chen ]
+  * fix: add RTL8852BS Bluetooth firmware
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Wed, 22 Oct 2025 08:02:16 +0000
+
+radxa-firmware (0.2.24) noble; urgency=medium
+
+  [ ZHANG Yuntian ]
+  * fix: clean up some letover files
+
+  [ Nascs Fang ]
+  * feat: feat: Add Qualcomm firmware
+  * feat: add radxa-firmware lintian-overrides
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Mon, 01 Sep 2025 08:11:43 +0000
+
+radxa-firmware (0.2.23) noble; urgency=medium
+
+  [ Mitchell Ma ]
+  * feat: update ap6256 firmware compatible with bcmdhd driver
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Fri, 18 Jul 2025 03:13:37 +0000
+
+radxa-firmware (0.2.22) jammy; urgency=medium
+
+  [ CodeChenL ]
+  * feat: add firmware for Mali CSF-based GPUs
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 30 May 2024 02:21:50 +0000
+
+radxa-firmware (0.2.21) jammy; urgency=medium
+
+  [ dependabot[bot] ]
+  * Bump softprops/action-gh-release from 1 to 2
+
+  [ CodeChenL ]
+  * fix: recover pnvm, make 6.1 kernel load firmware successfully
+  * fix: remove all AIC8800 firmware
+  * feat: add CODEOWNERS
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 02 Apr 2024 08:23:30 +0000
+
+radxa-firmware (0.2.20) jammy; urgency=medium
+
+  [ ZHANG Yuntian ]
+  * Import complete AIC8800 firmware set
+  * Remove existing AIC8800 SDIO firmware
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Mon, 04 Mar 2024 09:27:02 +0000
+
+radxa-firmware (0.2.19) jammy; urgency=medium
+
+  [ ZHANG Yuntian ]
+  * Update aic8800D80 firmware to aic8800d_linux_sdk_V3.0_2024_0116_for_oms
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Fri, 23 Feb 2024 06:58:17 +0000
+
+radxa-firmware (0.2.18) jammy; urgency=medium
+
+  [ Chuang Ma ]
+  * cyfmac43455-sdio.txt: Removed bt_mode argument
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 30 Jan 2024 08:13:09 +0000
+
+radxa-firmware (0.2.17) jammy; urgency=medium
+
+  [ dependabot[bot] ]
+  * Bump actions/upload-artifact from 3 to 4
+  * Bump actions/download-artifact from 3 to 4
+
+  [ ZHANG Yuntian ]
+  * Update aic8800D80 firmware to aic8800d_linux_sdk_V3.0_2023_1212_15dcf017
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 02 Jan 2024 06:39:25 +0000
+
+radxa-firmware (0.2.16) jammy; urgency=medium
+
+  [ ZHANG Yuntian ]
+  * Move AIC firmware to the default location defined in the vendor driver
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 28 Nov 2023 08:23:17 +0000
+
+radxa-firmware (0.2.15) jammy; urgency=medium
+
+  [ ZHANG Yuntian ]
+  * Fix Ubuntu installation
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 09 Nov 2023 08:26:31 +0000
+
+radxa-firmware (0.2.14) jammy; urgency=medium
+
+  [ ZHANG Yuntian ]
+  * Fix installation issue
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Wed, 08 Nov 2023 09:22:03 +0000
+
+radxa-firmware (0.2.13) jammy; urgency=medium
+
+  [ dependabot[bot] ]
+  * Bump actions/checkout from 3 to 4
+
+  [ ZHANG Yuntian ]
+  * Import R-Car firmwares
+
+  [ Stephen Chen ]
+  * add rtw8852b_fw.bin from lwfinger.com/download/rtw8852b_fw.bin
+
+  [ ZHANG Yuntian ]
+  * Make sure CI is running on main branch
+
+  [ Stephen Chen ]
+  * add AIC8800D80 firmware
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Wed, 08 Nov 2023 02:46:37 +0000
+
+radxa-firmware (0.2.12) jammy; urgency=medium
+
+  [ Chuang Ma ]
+  * cyfmac43455: fix Bluetooth and Wi-Fi simultaneous usage
+
+  [ ZHANG Yuntian ]
+  * Update CI test
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 29 Aug 2023 08:46:01 +0000
+
+radxa-firmware (0.2.11) jammy; urgency=medium
+
+  [ Alvin Xie ]
+  * update cyfmac43455 firmware
+
+  [ ZHANG Yuntian ]
+  * Update CI
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 11 Jul 2023 03:34:32 +0000
+
+radxa-firmware (0.2.10) stable; urgency=medium
+
+  [ Ken Wang ]
+  * Add BCM43430B0 and BCM4362A2 Bluetooth firmware
+  * Add bcmdhd firmware
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Fri, 12 May 2023 18:05:00 +0800
+
+radxa-firmware (0.2.9) stable; urgency=medium
+
+  [ ZHANG Yuntian ]
+  * Add RTL8723DS Bluetooth firmware
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Wed, 26 Apr 2023 21:15:39 +0800
+
+radxa-firmware (0.2.8) stable; urgency=medium
+
+  * Add RTL8723BE Bluetooth firmware
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Wed, 19 Apr 2023 16:41:57 +0800
+
+radxa-firmware (0.2.7) stable; urgency=medium
+
+  * Use Infineon provided NVRAM for brcm43455
+  * Add RTL8852BU Bluetooth firmware
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Mon, 10 Apr 2023 16:14:41 +0800
+
+radxa-firmware (0.2.6) stable; urgency=medium
+
+  * Add generic NVRAM file for AP6212
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 28 Feb 2023 11:06:17 +0800
+
+radxa-firmware (0.2.5) stable; urgency=medium
+
+  * Remove Mali firmware
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Wed, 22 Feb 2023 17:23:00 +0800
+
+radxa-firmware (0.2.4) stable; urgency=medium
+
+  * Add Mali-G610 firmware
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 21 Feb 2023 11:58:53 +0800
+
+radxa-firmware (0.2.3) stable; urgency=medium
+
+  * Fix Intel AX210 support
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 16 Feb 2023 19:09:06 +0800
+
+radxa-firmware (0.2.2) stable; urgency=medium
+
+  * Fix code style
+  * Add brcm/BCM4345C5.hcd Bluetooth firmware for AP6256
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 16 Feb 2023 11:43:45 +0800
+
+radxa-firmware (0.2.1) stable; urgency=medium
+
+  * Fix conflict with firmware-brcm80211
+  * Add brcm43455 NVRAM
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 22 Dec 2022 15:46:16 +0800
+
+radxa-firmware (0.2.0) stable; urgency=medium
+
+  First release to work with distro firmwares
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 22 Dec 2022 11:34:16 +0800
